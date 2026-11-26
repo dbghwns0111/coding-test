@@ -1,0 +1,23 @@
+{
+  // AI 기능 전체 끄기 (Copilot 채팅, 인라인 제안 등)
+  "chat.disableAIFeatures": true,
+  "github.copilot.enable": { "*": false },
+
+  // 회색 글씨로 미리 보여주는 인라인 제안 끄기
+  "editor.inlineSuggest.enabled": false,
+
+  // 타이핑할 때 뜨는 자동완성 목록 끄기
+  "editor.quickSuggestions": { "other": false, "comments": false, "strings": false },
+  "editor.suggestOnTriggerCharacters": false,
+  "editor.wordBasedSuggestions": "off",
+  "editor.snippetSuggestions": "none",
+  "editor.acceptSuggestionOnEnter": "off",
+
+  // 함수 괄호 칠 때 뜨는 인자 힌트 끄기
+  "editor.parameterHints.enabled": false,
+
+  // Pylance가 코드 옆에 보여주는 타입 힌트 끄기
+  "python.analysis.inlayHints.variableTypes": false,
+  "python.analysis.inlayHints.functionReturnTypes": false
+}{
+}
