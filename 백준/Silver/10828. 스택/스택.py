@@ -3,26 +3,29 @@ input = sys.stdin.readline
 
 num = int(input())
 stack = []
+result = []
 
-for i in range(num):
+for _ in range(num):
     line = input().split()
-    match line[0]:
-        case 'push':
-            stack.append(line[1])
-        case 'pop':
-            if not stack:
-                print(-1)
-            else:
-                print(stack.pop())
-        case 'size':
-            print(len(stack))
-        case 'empty':
-            if not stack:
-                print(1)
-            else:
-                print(0)
-        case 'top':
-            if not stack:
-                print(-1)
-            else:
-                print(stack[-1])
+
+    if line[0] == 'push':
+        stack.append(int(line[1]))
+    elif line[0] == 'pop':
+        if not stack:
+            result.append(-1)
+        else:
+            result.append(stack.pop())
+    elif line[0] == 'size':
+        result.append(len(stack))
+    elif line[0] == 'empty':
+        if not stack:
+            result.append(1)
+        else:
+            result.append(0)
+    elif line[0] == 'top':
+        if not stack:
+            result.append(-1)
+        else:
+            result.append(stack[-1])
+
+print('\n'.join(map(str,result)))
