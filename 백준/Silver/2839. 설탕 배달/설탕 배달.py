@@ -3,24 +3,13 @@ input = sys.stdin.readline
 
 N = int(input())
 
-status = True
+cnt = -1
 
-for i in range (N//3):
-    cnt = 0
-    temp = N - 3*i
-    if temp == 3:
-        cnt = i+1
-        status = True
-        break
-    if temp % 5 == 0:
-        cnt = i + temp//5
-        status = True
-        break
-    else:
-        status = False
-        continue
+for i in range(N//3 + 1):
+    remain = N - 3*i
 
-if status == True:
-    print(cnt)
-else:
-    print(-1)
+    if remain % 5 == 0:
+        cnt = i + remain//5
+        break
+
+print(cnt)
