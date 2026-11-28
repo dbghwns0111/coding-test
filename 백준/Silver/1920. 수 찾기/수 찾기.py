@@ -2,17 +2,22 @@ import sys
 input = sys.stdin.readline
 
 N = int(input())
-list_1 = input().split()
+list_nums = input().split()
+set_nums = set(list_nums)
+
 
 dic = {}
-for i in range(N):
-    dic[list_1[i]] = 0
+for x in set_nums:
+    dic[x] = 0
 
 M = int(input())
-list_2 = input().split()
+target = input().split()
 
-for key in list_2:
+result = []
+for key in target:
     if key in dic:
-        print(1)
+        result.append(1)
     else:
-        print(0)
+        result.append(0)
+
+print('\n'.join(map(str,result)))
